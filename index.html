@@ -556,11 +556,13 @@
       background: var(--green-light);
     }
 
-    .booking-map-frame iframe {
+    .booking-map-frame img {
       display: block;
       width: 100%;
-      height: 470px;
-      border: 0;
+      height: auto;
+      max-height: 650px;
+      object-fit: contain;
+      background: #10251d;
     }
 
     .booking-map-note {
@@ -656,7 +658,7 @@
       .hero-photo { min-height: 400px; margin: 0 10px; }
       .hero-photo img { height: 400px; }
       .booking-map-panel { padding: 18px; }
-      .booking-map-frame iframe { height: 360px; }
+      .booking-map-frame img { max-height: 520px; }
       .photo-label { left: -8px; }
       .features, .pricing-grid { grid-template-columns: 1fr; }
       .nav-links { gap: 12px; font-size: .82rem; }
@@ -1034,19 +1036,19 @@
           </p>
         </div>
         <div class="booking-map-frame">
-          <iframe
-            src="https://www.google.com/maps/d/embed?mid=1X9pcMW8koOcc7ap0rJjcOUgDv2jtH8U&amp;ehbc=2E312F"
-            title="Ungefärligt planerat tomteområde i Vega"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen>
-          </iframe>
+          <a href="vega1.jpg" target="_blank" rel="noopener">
+            <img
+              src="vega1.jpg"
+              alt="Karta som visar Tomtens ungefärliga planerade besöksområde i Vega"
+              loading="lazy">
+          </a>
         </div>
         <p class="booking-map-note">
-          Området är preliminärt och kan justeras. Besöken planeras geografiskt
-          för att samla familjer som bor nära varandra och minska onödiga förflyttningar.
-          Önskade tider kan därför behöva flyttas något. Du får den slutliga tiden
-          bekräftad via mejl.
+          Kartan visar ett ungefärligt besöksområde i Vega och är preliminär.
+          Det exakta området och rutten kan justeras utifrån inkomna bokningar.
+          Besöken planeras så att familjer som bor nära varandra kan få besök i följd
+          och onödiga förflyttningar undviks. Önskad starttid kan därför behöva
+          ändras något. Du får alltid den slutliga tiden bekräftad via mejl.
         </p>
       </div>
     </section>
