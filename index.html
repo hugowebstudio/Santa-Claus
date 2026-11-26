@@ -762,51 +762,22 @@
         <div class="section-heading">
           <div class="eyebrow">Tydliga priser</div>
           <h2>Välj ert tomtebesök</h2>
-          <p>Välj upplägget som passar er familj. Alla besök behöver bokas i förväg.</p>
+          <p>Ett fast pris för ett mysigt tomtebesök. Besöket behöver bokas i förväg.</p>
         </div>
 
         <div class="pricing-grid">
-          <article class="price-card">
-            <div class="eyebrow">Klassiskt besök</div>
-            <h3>Tomten knackar på</h3>
+          <article class="price-card featured" style="grid-column:1/-1;max-width:760px;margin:0 auto">
+            <div class="eyebrow">Ett enkelt och mysigt tomtebesök</div>
+            <h3>Tomten kommer på besök</h3>
             <div class="price">600 kr</div>
-            <p>Ca 5–10 minuter</p>
+            <p>Fast pris per besök · Gäller både lägenhet och hus i Vega</p>
             <ul>
-              <li>Tomten knackar på och hälsar</li>
-              <li>Ett mysigt möte vid dörren</li>
-              <li>Utdelning av förberedda julklappar</li>
-              <li>En klassisk julhälsning</li>
+              <li>Tomten kommer gående en kort bit, vinkar och knackar på</li>
+              <li>Ett mysigt möte och en julhälsning vid dörren</li>
+              <li>Tomten tar fram säcken och delar ut familjens förberedda julklappar</li>
+              <li>En vuxen hjälper gärna till med namn och paket eftersom tomtemasken begränsar sikten</li>
             </ul>
-            <a class="button" href="#boka" data-package="Tomten knackar på – 600 kr">Välj klassiskt</a>
-          </article>
-
-          <article class="price-card featured">
-            <div class="eyebrow">Lite extra julmagi</div>
-            <h3>Tomten kommer utifrån</h3>
-            <div class="price">800 kr</div>
-            <p>Ca 10–15 minuter</p>
-            <ul>
-              <li>Allt i det klassiska besöket</li>
-              <li>Tomten kommer gående utifrån</li>
-              <li>Vinkar och går fram till huset</li>
-              <li>En extra stämningsfull ankomst</li>
-            </ul>
-            <a class="button" href="#boka" data-package="Tomten kommer utifrån – 800 kr">Välj detta besök</a>
-          </article>
-
-          <article class="price-card">
-            <div class="eyebrow">Premiumbesök</div>
-            <h3>Tomten stannar inne</h3>
-            <div class="price">1 000 kr</div>
-            <p>Ca 15–20 minuter</p>
-            <ul>
-              <li>Tomten kommer in och hälsar</li>
-              <li>Mer tid för samtal med familjen</li>
-              <li>Sitter i vardagsrummet om ni önskar</li>
-              <li>Delar ut julklapparna en och en</li>
-              <li>Möjlighet för familjen att ta egna bilder</li>
-            </ul>
-            <a class="button" href="#boka" data-package="Tomten stannar inne – 1 000 kr">Välj premium</a>
+            <a class="button" href="#boka" data-package="Tomtebesök i Vega – 600 kr">Skicka bokningsförfrågan</a>
           </article>
         </div>
 
@@ -1001,13 +972,10 @@
 
           <label for="package">Önskat besök</label>
           <select id="package" name="package" required>
-            <option value="">Välj ett upplägg</option>
-            <option value="Tomten knackar på – 600 kr">Tomten knackar på – 600 kr (ca 5–10 min)</option>
-            <option value="Tomten kommer utifrån – 800 kr">Tomten kommer utifrån – 800 kr (ca 10–15 min)</option>
-            <option value="Tomten stannar inne – 1 000 kr">Tomten stannar inne – 1 000 kr (ca 15–20 min)</option>
-            <option value="Jag vill diskutera upplägget">Jag vill diskutera upplägget (upp till ca 20 min)</option>
+            <option value="">Välj tomtebesök</option>
+            <option value="Tomtebesök i Vega – 600 kr">Tomtebesök i Vega – 600 kr (fast pris)</option>
           </select>
-          <p class="form-note" id="duration-note">Välj ett paket för att se ungefärlig besökstid.</p>
+          <p class="form-note" id="duration-note">Besökets upplägg och ungefärliga längd stäms av när vi bekräftar bokningen.</p>
 
           <label for="details">Övrig information (valfritt)</label>
           <textarea id="details" name="details" placeholder="Exempelvis antal barn, ungefärliga åldrar, julklappsutdelning eller andra önskemål. Skriv inte känsliga personuppgifter."></textarea>
@@ -1041,18 +1009,26 @@
           </details>
 
           <details>
-            <summary>Kan tomten komma runt trädgården?</summary>
+            <summary>Hur går tomtebesöket till?</summary>
             <p>
-              Ja, det ingår i upplägget där tomten kommer utifrån.
-              Berätta gärna om förutsättningarna vid bokningen.
+              Tomten kommer gående en kort bit, vinkar, knackar på och hälsar.
+              Sedan tar tomten fram säcken och delar ut familjens förberedda julklappar.
             </p>
           </details>
 
           <details>
-            <summary>Kan tomten komma in i vardagsrummet?</summary>
+            <summary>Vad behöver vi förbereda?</summary>
             <p>
-              Ja, vardagsrumsbesök och mer tid tillsammans ingår i premiumbesöket.
-              Skriv gärna eventuella önskemål i bokningsförfrågan.
+              Lägg fram julklapparna på en bestämd plats och märk dem tydligt med namn.
+              En vuxen behöver finnas nära och hjälpa tomten att hitta rätt paket eftersom masken begränsar sikten.
+            </p>
+          </details>
+
+          <details>
+            <summary>Gäller samma pris för lägenhet och hus?</summary>
+            <p>
+              Ja, priset är 600 kr per besök både för lägenhet och hus i Vega.
+              Skriv gärna i bokningsförfrågan om det finns något särskilt att tänka på vid entrén.
             </p>
           </details>
 
@@ -1130,10 +1106,7 @@
     };
 
     const packageDurations = {
-      "Tomten knackar på – 600 kr": "Cirka 5–10 minuter",
-      "Tomten kommer utifrån – 800 kr": "Cirka 10–15 minuter",
-      "Tomten stannar inne – 1 000 kr": "Cirka 15–20 minuter",
-      "Jag vill diskutera upplägget": "Planera för upp till cirka 20 minuter"
+      "Tomtebesök i Vega – 600 kr": "Besökets upplägg och ungefärliga längd stäms av personligen."
     };
 
     function minutesFromTime(value) {
@@ -1162,9 +1135,7 @@
     function updateStartTimes() {
       const periods = bookingPeriods[dateInput.value] || [];
       const selectedPeriod = periods[Number(periodSelect.value)];
-      const selectedPackage = packageSelect.value;
-      const maxDuration = selectedPackage.includes("600 kr") ? 10 :
-        selectedPackage.includes("800 kr") ? 15 : 20;
+      const maxDuration = 20;
 
       timeSelect.innerHTML = '<option value="">Välj starttid</option>';
       if (!selectedPeriod) return;
